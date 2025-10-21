@@ -1,0 +1,21 @@
+<h3>Tarefas </h3> <a routerLink="/cadastro"> Ir Para Cadastros</a>
+<p>Total de Tarefas Cadastradas {{listaTarefas.length}}</p>
+@if (listaTarefas.length === 0 ) {
+<h3>Nenhuma Tarefa Cadastrada</h3>
+}
+
+@for (item of listaTarefas; track $index) {
+<li>
+    <div>
+        <strong>{{ item.titulo }}</strong>
+        <p>{{ item.conteudo }}</p>
+        <small>
+             {{item.data}}
+        </small>
+    </div>
+    <button class="btn btn-outline-danger btn-sm" (click)="remover(item.id)">Remover</button>
+    <button (click)="concluir(item.id)">
+        {{ item.concluida ? 'Desmarcar' : 'Concluir' }}
+    </button>
+</li>
+}

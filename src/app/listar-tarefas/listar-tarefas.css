@@ -1,0 +1,131 @@
+/* Estilos globais para a página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6; /* Fundo suave */
+    color: #333;
+    padding: 20px;
+}
+
+/* Estilos para o container principal (se houver, adicione uma div ou section) */
+/* Exemplo: .container { max-width: 800px; margin: 0 auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); } */
+
+h3 {
+    color: #007bff; /* Azul primário para os títulos */
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+/* Estilo para o link "Ir Para Cadastros" */
+a[routerLink="/cadastro"] {
+    display: inline-block;
+    background-color: #28a745; /* Verde para ação de cadastro */
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-bottom: 20px;
+}
+
+a[routerLink="/cadastro"]:hover {
+    background-color: #218838;
+}
+
+/* Estilo para a contagem total de tarefas */
+p {
+    font-size: 1.1em;
+    color: #6c757d; /* Cinza suave */
+    margin-bottom: 15px;
+}
+
+/* Estilo para a lista não ordenada (a lista de <li>) */
+ul {
+    list-style: none; /* Remove os marcadores de lista */
+    padding: 0;
+}
+
+/* Estilo para cada item da lista (<li>) */
+li {
+    display: flex; /* Para alinhar o conteúdo e os botões */
+    justify-content: space-between; /* Espaça o conteúdo e os botões */
+    align-items: center; /* Alinha verticalmente */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+li:hover {
+    transform: translateY(-2px); /* Efeito de elevação ao passar o mouse */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Container do texto da tarefa (titulo e conteudo) */
+li > div {
+    flex-grow: 1; /* Ocupa o máximo de espaço possível */
+    margin-right: 15px;
+}
+
+/* Título da tarefa */
+li strong {
+    display: block; /* Garante que o título e o conteúdo fiquem em linhas separadas */
+    font-size: 1.2em;
+    color: #343a40;
+    margin-bottom: 4px;
+}
+
+/* Conteúdo e data da tarefa */
+li small {
+    display: block;
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+/* Estilos gerais para botões */
+button {
+    cursor: pointer;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    margin-left: 8px; /* Espaçamento entre os botões */
+    transition: all 0.3s;
+}
+
+/* Botão de Remover */
+.btn-outline-danger {
+    color: #dc3545; /* Vermelho */
+    background-color: transparent;
+    border: 1px solid #dc3545;
+}
+
+.btn-outline-danger:hover {
+    color: white;
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* Botão de Concluir/Desmarcar (o segundo botão) */
+li button:last-of-type {
+    background-color: #007bff; /* Azul para ação de concluir */
+    color: white;
+}
+
+li button:last-of-type:hover {
+    background-color: #0056b3;
+}
+
+/* Estilo para quando não há tarefas */
+h3:last-of-type { /* O segundo h3, que é "Nenhuma Tarefa Cadastrada" */
+    color: #6c757d;
+    font-style: italic;
+    text-align: center;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 5px;
+    border: 1px dashed #ced4da;
+}

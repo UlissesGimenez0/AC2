@@ -1,0 +1,11 @@
+<form (ngSubmit)="adicionarTarefa()">
+    <input class="form-control" [(ngModel)]="titulo" name="titulo" placeholder="Insira o titulo da tarefa" required>
+    <input class="form-control" [(ngModel)]="conteudo" name="conteudo" placeholder="Defina o conteudo da Tarefa"
+        required>
+    <button class="btn btn-success" type="submit">Adicionar Tarefa</button>
+
+
+
+    <a routerLink="/listartarefas">Acessar Lista de Tarefas</a>
+
+</form>
